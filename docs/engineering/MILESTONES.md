@@ -492,3 +492,8 @@ gradient verification, neural-operator spike. `test_m27` 2 tests and
 Nine contracted role passes with real fit/replay, and a tabular transition
 model evaluated on held-out simulator transitions. `test_m28` 2 tests and
 `test-agentic-world` 18 checks pass. VERIFIED; commit pending.
+
+## M29 — Full AutoTransformers breadth
+
+Grid/random/adaptive/multifidelity architecture search with latency and seeds.
+`test_m29` 2 tests and `test-autotrans-full` 18 checks pass. VERIFIED; commit pending.

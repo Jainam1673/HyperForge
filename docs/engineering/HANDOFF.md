@@ -23,6 +23,10 @@ docs/engineering/AUTODL_FULL.md
 docs/engineering/AUTORL_FULL.md
 docs/engineering/SCIAI_FULL.md
 docs/engineering/AGENTIC_WORLD.md
+docs/engineering/AUTOTRANS_FULL.md
+src/hyperforge/autotrans/full.mojo
+src/hyperforge/cli/autotrans_full_cmd.mojo
+tests/test_m29.mojo, tests/integration_m29.sh
 src/hyperforge/agentic/full.mojo
 src/hyperforge/worldmodel/full.mojo
 src/hyperforge/cli/agentic_world_cmd.mojo

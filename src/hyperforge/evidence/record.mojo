@@ -46,6 +46,7 @@ comptime RECORD_SCIAI_OUTCOME = "sciai_outcome"
 comptime RECORD_SWARM_OUTCOME = "swarm_outcome"
 comptime RECORD_SWARM_ROLE = "swarm_role"
 comptime RECORD_WORLD_OUTCOME = "world_outcome"
+comptime RECORD_AUTOTRANS_FULL = "autotrans_full"
 
 
 struct Field:

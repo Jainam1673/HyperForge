@@ -56,6 +56,7 @@ from hyperforge.cli.autodl_full_cmd import run_autodl_full
 from hyperforge.cli.autorl_full_cmd import run_autorl_full
 from hyperforge.cli.sciai_full_cmd import run_sciai_full
 from hyperforge.cli.agentic_world_cmd import run_swarm_cmd, run_world_cmd
+from hyperforge.cli.autotrans_full_cmd import run_autotrans_full
 from hyperforge.cli.sciml_cmd import (
     list_problems as sciml_list,
     solve_problem as sciml_solve,
@@ -274,7 +275,18 @@ def main() raises:
             code = EXIT_USAGE
     elif parsed.command == "autotransformers":
         ref ta = parsed.args
-        if ta[0] == "run":
+        if ta[0] == "full":
+            var budget = 4
+            var seed: UInt64 = 42
+            var seeds = 2
+            if len(ta) >= 3:
+                budget = Int(ta[2])
+            if len(ta) >= 4:
+                seed = UInt64(Int(ta[3]))
+            if len(ta) >= 5:
+                seeds = Int(ta[4])
+            code = run_autotrans_full(".", ta[1], budget, seed, seeds)
+        elif ta[0] == "run":
             var budget = 3
             var seed: UInt64 = 42
             if len(ta) >= 2:

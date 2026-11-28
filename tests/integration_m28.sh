@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# M28 integration: agentic swarm and world models.
+# M29 integration: agentic swarm and world models.
 # Run with: pixi run test-agentic-world
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -37,7 +37,7 @@ check_output "coverage:" "coverage"
 check_output "reward_mae:" "reward model"
 check_output "held-out simulator transitions; no extrapolation" "world honesty"
 check_status 0 "version" "$BIN" --version
-check_output "hyperforge 0.1.0 (M28)" "version text"
+check_output "hyperforge 0.1.0 (M29)" "version text"
 check_status 2 "bad swarm" "$BIN" swarm nonsense
 check_status 2 "bad world" "$BIN" worldmodel nonsense
 roles=$(grep -c '|swarm_role|' "$TMPD/workspace/experiments/hf-journal.hfj" || true)

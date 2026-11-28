@@ -47,6 +47,7 @@ from hyperforge.evidence.record import (
     RECORD_SWARM_OUTCOME,
     RECORD_SWARM_ROLE,
     RECORD_WORLD_OUTCOME,
+    RECORD_AUTOTRANS_FULL,
     parse_record,
     serialize_record,
 )
@@ -319,6 +320,24 @@ def required_fields_present(record: JournalRecord) raises -> Bool:
         required.append("action")
         required.append("terminal_state")
         required.append("evidence")
+    elif record.kind == RECORD_AUTOTRANS_FULL:
+        required.append("schema")
+        required.append("policy")
+        required.append("seed")
+        required.append("budget")
+        required.append("seeds")
+        required.append("d_model")
+        required.append("heads")
+        required.append("ff_hidden")
+        required.append("layers")
+        required.append("history")
+        required.append("parameters")
+        required.append("validation_mse")
+        required.append("test_mse")
+        required.append("latency")
+        required.append("trained")
+        required.append("distinct")
+        required.append("promotions")
     elif record.kind == RECORD_WORLD_OUTCOME:
         required.append("schema")
         required.append("seed")

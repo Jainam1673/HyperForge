@@ -400,6 +400,11 @@ after reproduction (held-out audit clean); world model reached 1.0 transition
 accuracy on covered held-out pairs. Total: 143 unit tests and 481 integration
 checks.
 
+## M29 results
+
+`test_m29` 2 tests pass; `test-autotrans-full` 18 checks pass. Total: 145 unit
+tests and 499 integration checks.
+
 ## Environment limitation
 
 A fresh `pixi install --frozen` into `/tmp/opencode/cleanhf3` failed with

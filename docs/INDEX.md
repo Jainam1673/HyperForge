@@ -37,6 +37,7 @@ Observed facts live in `engineering/`:
 | `engineering/EXPANSION_ROADMAP.md` | Post-M21 expansion: broader algorithm space, full AutoLLM lifecycle, interconnection. |
 | `engineering/TECH_INVENTORY.md` | Every tech name with its full scope, current status, and boundary. |
 | `engineering/AUTOML_FULL.md` | Complete AutoML algorithm inventory and verified results. |
+| `engineering/AUTOTRANS_FULL.md` | Full transformer architecture search breadth. |
 | `engineering/AGENTIC_WORLD.md` | Contracted agentic roles and held-out world models. |
 | `engineering/SCIAI_FULL.md` | Full SciAI breadth, UQ, gradients, operator spike. |
 | `engineering/AUTORL_FULL.md` | Full AutoRL algorithms, safety, and held-out evaluation. |
