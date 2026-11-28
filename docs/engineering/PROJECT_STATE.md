@@ -143,7 +143,7 @@ Agentic + World Models: M28, VERIFIED (2 unit tests, 18 integration checks,
 AutoTransformers full breadth: M29, VERIFIED (2 unit tests, 18 integration checks,
 `AUTOTRANS_FULL.md`). M29 commit: `b5d319d`.
 HPC + gated families: M30, VERIFIED (2 unit tests, 17 integration checks,
-`HPC_FULL.md`). Final verification: 147 unit / 516 integration. M30 commit pending.
+`HPC_FULL.md`). Final verification: 147 unit / 516 integration. M30 commit: `07c50cf`.
 Final documentation pass: README rewritten as the canonical user guide;
 `ARCHITECTURE.md` created from the implemented tree; `--help` planned-command
 list corrected. No behavior change beyond help text; build and 123 unit tests
