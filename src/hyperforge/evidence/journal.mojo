@@ -48,6 +48,8 @@ from hyperforge.evidence.record import (
     RECORD_SWARM_ROLE,
     RECORD_WORLD_OUTCOME,
     RECORD_AUTOTRANS_FULL,
+    RECORD_HPC_OUTCOME,
+    RECORD_GATED_STATUS,
     parse_record,
     serialize_record,
 )
@@ -320,6 +322,24 @@ def required_fields_present(record: JournalRecord) raises -> Bool:
         required.append("action")
         required.append("terminal_state")
         required.append("evidence")
+    elif record.kind == RECORD_HPC_OUTCOME:
+        required.append("schema")
+        required.append("size")
+        required.append("repetitions")
+        required.append("target")
+        required.append("cpu_seconds")
+        required.append("cpu_bytes_per_second")
+        required.append("gpu_seconds")
+        required.append("gpu_bytes_per_second")
+        required.append("correctness_error")
+        required.append("memory")
+        required.append("parallelism")
+    elif record.kind == RECORD_GATED_STATUS:
+        required.append("schema")
+        required.append("capability")
+        required.append("status")
+        required.append("prerequisite")
+        required.append("reason")
     elif record.kind == RECORD_AUTOTRANS_FULL:
         required.append("schema")
         required.append("policy")

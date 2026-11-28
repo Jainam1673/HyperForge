@@ -405,6 +405,12 @@ checks.
 `test_m29` 2 tests pass; `test-autotrans-full` 18 checks pass. Total: 145 unit
 tests and 499 integration checks.
 
+## M30 final verification
+
+`test_m30` 2 tests pass; `test-hpc` 17 checks pass. All 30 integration suites
+pass: 516 checks. `pixi run test` exits 0 with 147 unit tests. CPU reference at
+size 1024 outperformed the GPU kernel on MX230 — recorded as an honest result.
+
 ## Environment limitation
 
 A fresh `pixi install --frozen` into `/tmp/opencode/cleanhf3` failed with

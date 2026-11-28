@@ -497,3 +497,11 @@ model evaluated on held-out simulator transitions. `test_m28` 2 tests and
 
 Grid/random/adaptive/multifidelity architecture search with latency and seeds.
 `test_m29` 2 tests and `test-autotrans-full` 18 checks pass. VERIFIED; commit pending.
+
+## M30 — Full HPC breadth and gated families
+
+Measured CPU/GPU throughput with honest memory/parallelism limits and a
+four-vendor target matrix; explicit BLOCKED status for MAX-gated families.
+`test_m30` 2 tests and `test-hpc` 17 checks pass. VERIFIED; commit pending.
+This completes the implementable program; MAX-gated families remain blocked by
+an unverified interface, not by missing intent.

@@ -57,6 +57,8 @@ from hyperforge.cli.autorl_full_cmd import run_autorl_full
 from hyperforge.cli.sciai_full_cmd import run_sciai_full
 from hyperforge.cli.agentic_world_cmd import run_swarm_cmd, run_world_cmd
 from hyperforge.cli.autotrans_full_cmd import run_autotrans_full
+from hyperforge.cli.hpc_cmd import run_hpc_cmd
+from hyperforge.cli.gated_cmd import run_gated_status
 from hyperforge.cli.sciml_cmd import (
     list_problems as sciml_list,
     solve_problem as sciml_solve,
@@ -430,6 +432,16 @@ def main() raises:
             code = show_joint(".")
         else:
             code = EXIT_USAGE
+    elif parsed.command == "hpc":
+        var size = 1024
+        var repetitions = 5
+        if len(parsed.args) >= 2:
+            size = Int(parsed.args[1])
+        if len(parsed.args) >= 3:
+            repetitions = Int(parsed.args[2])
+        code = run_hpc_cmd(".", size, repetitions)
+    elif parsed.command == "gated":
+        code = run_gated_status(".")
     elif parsed.command == "swarm":
         var budget = 8
         var seed: UInt64 = 42

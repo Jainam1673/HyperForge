@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# M29 integration: full AutoTransformers breadth.
+# M30 integration: full AutoTransformers breadth.
 # Run with: pixi run test-autotrans-full
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -34,7 +34,7 @@ check_output "latency:" "measured latency"
 check_output "distinct:" "architecture diversity"
 check_output "promotions:" "fidelity promotions"
 check_status 0 "version" "$BIN" --version
-check_output "hyperforge 0.1.0 (M29)" "version text"
+check_output "hyperforge 0.1.0 (M30)" "version text"
 check_status 1 "bad policy" "$BIN" autotransformers full nonsense 4 42 2
 count=$(grep -c '|autotrans_full|' "$TMPD/workspace/experiments/hf-journal.hfj" || true)
 if [ "$count" -eq 4 ]; then pass=$((pass+1)); else echo "FAIL [journal]: expected 4, got $count"; fail=$((fail+1)); fi

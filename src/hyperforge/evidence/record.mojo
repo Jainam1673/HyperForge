@@ -47,6 +47,8 @@ comptime RECORD_SWARM_OUTCOME = "swarm_outcome"
 comptime RECORD_SWARM_ROLE = "swarm_role"
 comptime RECORD_WORLD_OUTCOME = "world_outcome"
 comptime RECORD_AUTOTRANS_FULL = "autotrans_full"
+comptime RECORD_HPC_OUTCOME = "hpc_outcome"
+comptime RECORD_GATED_STATUS = "gated_status"
 
 
 struct Field:

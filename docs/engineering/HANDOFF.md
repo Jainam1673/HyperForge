@@ -24,6 +24,11 @@ docs/engineering/AUTORL_FULL.md
 docs/engineering/SCIAI_FULL.md
 docs/engineering/AGENTIC_WORLD.md
 docs/engineering/AUTOTRANS_FULL.md
+docs/engineering/HPC_FULL.md
+src/hyperforge/hpc/full.mojo
+src/hyperforge/cli/hpc_cmd.mojo
+src/hyperforge/cli/gated_cmd.mojo
+tests/test_m30.mojo, tests/integration_m30.sh
 src/hyperforge/autotrans/full.mojo
 src/hyperforge/cli/autotrans_full_cmd.mojo
 tests/test_m29.mojo, tests/integration_m29.sh

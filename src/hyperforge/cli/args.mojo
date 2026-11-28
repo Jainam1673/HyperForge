@@ -101,6 +101,8 @@ def parse_tokens(args: List[String]) raises -> CliArgs:
             or token == "sciai"
             or token == "swarm"
             or token == "worldmodel"
+            or token == "hpc"
+            or token == "gated"
         ):
             result.command = token
         elif token.startswith("-"):
@@ -131,6 +133,8 @@ def parse_tokens(args: List[String]) raises -> CliArgs:
             or result.command == "sciai"
             or result.command == "swarm"
             or result.command == "worldmodel"
+            or result.command == "hpc"
+            or result.command == "gated"
         ):
             result.args.append(token)
         elif result.command == "init" and result.target == "":
@@ -216,6 +220,12 @@ def parse_tokens(args: List[String]) raises -> CliArgs:
         result.error = "usage: hyperforge benchmark kernel [name] [size] [repetitions]"
     if result.apply and result.command != "rsi":
         result.error = "--apply is only valid with 'rsi run|rollback'"
+    if result.command == "hpc":
+        if len(result.args) < 1 or len(result.args) > 3 or result.args[0] != "full":
+            result.error = "usage: hyperforge hpc full [size] [repetitions]"
+    if result.command == "gated":
+        if len(result.args) != 1 or result.args[0] != "status":
+            result.error = "usage: hyperforge gated status"
     if result.command == "swarm":
         if len(result.args) < 1 or len(result.args) > 3 or result.args[0] != "run":
             result.error = "usage: hyperforge swarm run [budget] [seed]"

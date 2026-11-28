@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# M29 integration: full SciAI breadth.
+# M30 integration: full SciAI breadth.
 # Run with: pixi run test-sciai-full
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -38,7 +38,7 @@ check_output "SciML + UQ, SciDL baselines, SciRL selection, differentiable simul
 check_output "UQ intervals are bootstrap ensembles with stated noise assumptions" "UQ assumptions"
 check_output "affine parameter-to-solution spike, not a DeepONet/FNO" "operator honesty"
 check_status 0 "version" "$BIN" --version
-check_output "hyperforge 0.1.0 (M29)" "version text"
+check_output "hyperforge 0.1.0 (M30)" "version text"
 check_status 2 "bad subcommand" "$BIN" sciai nonsense
 count=$(grep -c '|sciai_outcome|' "$TMPD/workspace/experiments/hf-journal.hfj" || true)
 if [ "$count" -eq 3 ]; then pass=$((pass+1)); else echo "FAIL [journal]: expected 3, got $count"; fail=$((fail+1)); fi
