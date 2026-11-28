@@ -55,6 +55,7 @@ from hyperforge.cli.serve_cmd import status_command as serve_status_command
 from hyperforge.cli.autodl_full_cmd import run_autodl_full
 from hyperforge.cli.autorl_full_cmd import run_autorl_full
 from hyperforge.cli.sciai_full_cmd import run_sciai_full
+from hyperforge.cli.agentic_world_cmd import run_swarm_cmd, run_world_cmd
 from hyperforge.cli.sciml_cmd import (
     list_problems as sciml_list,
     solve_problem as sciml_solve,
@@ -417,6 +418,22 @@ def main() raises:
             code = show_joint(".")
         else:
             code = EXIT_USAGE
+    elif parsed.command == "swarm":
+        var budget = 8
+        var seed: UInt64 = 42
+        if len(parsed.args) >= 2:
+            budget = Int(parsed.args[1])
+        if len(parsed.args) >= 3:
+            seed = UInt64(Int(parsed.args[2]))
+        code = run_swarm_cmd(".", budget, seed)
+    elif parsed.command == "worldmodel":
+        var seed: UInt64 = 42
+        var limit = 48
+        if len(parsed.args) >= 2:
+            seed = UInt64(Int(parsed.args[1]))
+        if len(parsed.args) >= 3:
+            limit = Int(parsed.args[2])
+        code = run_world_cmd(".", seed, limit)
     elif parsed.command == "sciai":
         var seed: UInt64 = 42
         if len(parsed.args) >= 2:

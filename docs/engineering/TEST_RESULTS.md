@@ -393,6 +393,13 @@ integration checks.
 0.007 of truth; jet and finite-difference gradients agree to 1e-12; bandit
 outperformed random. Total: 141 unit tests and 463 integration checks.
 
+## M28 results
+
+`test_m28` 2 tests pass; `test-agentic-world` 18 checks pass. Swarm accepted
+after reproduction (held-out audit clean); world model reached 1.0 transition
+accuracy on covered held-out pairs. Total: 143 unit tests and 481 integration
+checks.
+
 ## Environment limitation
 
 A fresh `pixi install --frozen` into `/tmp/opencode/cleanhf3` failed with

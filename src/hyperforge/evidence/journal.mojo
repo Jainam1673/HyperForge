@@ -44,6 +44,9 @@ from hyperforge.evidence.record import (
     RECORD_AUTODL_FULL,
     RECORD_AUTORL_FULL,
     RECORD_SCIAI_OUTCOME,
+    RECORD_SWARM_OUTCOME,
+    RECORD_SWARM_ROLE,
+    RECORD_WORLD_OUTCOME,
     parse_record,
     serialize_record,
 )
@@ -299,6 +302,34 @@ def required_fields_present(record: JournalRecord) raises -> Bool:
         required.append("seed")
         required.append("validation_score")
         required.append("valid")
+    elif record.kind == RECORD_SWARM_OUTCOME:
+        required.append("schema")
+        required.append("seed")
+        required.append("budget")
+        required.append("accepted")
+        required.append("falsified")
+        required.append("reproduced")
+        required.append("passes")
+    elif record.kind == RECORD_SWARM_ROLE:
+        required.append("schema")
+        required.append("role")
+        required.append("input_ids")
+        required.append("output_id")
+        required.append("budget")
+        required.append("action")
+        required.append("terminal_state")
+        required.append("evidence")
+    elif record.kind == RECORD_WORLD_OUTCOME:
+        required.append("schema")
+        required.append("seed")
+        required.append("states")
+        required.append("actions")
+        required.append("training_transitions")
+        required.append("heldout_transitions")
+        required.append("transition_accuracy")
+        required.append("reward_mae")
+        required.append("coverage")
+        required.append("model_entries")
     elif record.kind == RECORD_SCIAI_OUTCOME:
         required.append("schema")
         required.append("problem")

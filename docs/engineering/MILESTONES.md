@@ -486,3 +486,9 @@ transfer result retained. VERIFIED; commit pending.
 Three analytic problems; SciML+UQ, SciDL baselines, SciRL selection, jet
 gradient verification, neural-operator spike. `test_m27` 2 tests and
 `test-sciai-full` 17 checks pass. VERIFIED; commit pending.
+
+## M28 — Agentic roles and World Models
+
+Nine contracted role passes with real fit/replay, and a tabular transition
+model evaluated on held-out simulator transitions. `test_m28` 2 tests and
+`test-agentic-world` 18 checks pass. VERIFIED; commit pending.

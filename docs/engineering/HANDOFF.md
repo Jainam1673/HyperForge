@@ -22,6 +22,11 @@ docs/engineering/MAX_READINESS.md
 docs/engineering/AUTODL_FULL.md
 docs/engineering/AUTORL_FULL.md
 docs/engineering/SCIAI_FULL.md
+docs/engineering/AGENTIC_WORLD.md
+src/hyperforge/agentic/full.mojo
+src/hyperforge/worldmodel/full.mojo
+src/hyperforge/cli/agentic_world_cmd.mojo
+tests/test_m28.mojo, tests/integration_m28.sh
 src/hyperforge/sciai/full.mojo
 src/hyperforge/cli/sciai_full_cmd.mojo
 tests/test_m27.mojo, tests/integration_m27.sh

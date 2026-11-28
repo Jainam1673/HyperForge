@@ -137,7 +137,9 @@ AutoDL full breadth: M25, VERIFIED (2 unit tests, 17 integration checks,
 AutoRL full breadth: M26, VERIFIED (3 unit tests, 21 integration checks,
 `AUTORL_FULL.md`). M26 commit: `942e074` (docs `c35891c`).
 SciAI full breadth: M27, VERIFIED (2 unit tests, 17 integration checks,
-`SCIAI_FULL.md`). M27 commit: `ec4e586`.
+`SCIAI_FULL.md`). M27 commit: `ec4e586` (docs `1788ab7`).
+Agentic + World Models: M28, VERIFIED (2 unit tests, 18 integration checks,
+`AGENTIC_WORLD.md`). M28 commit pending.
 Final documentation pass: README rewritten as the canonical user guide;
 `ARCHITECTURE.md` created from the implemented tree; `--help` planned-command
 list corrected. No behavior change beyond help text; build and 123 unit tests
